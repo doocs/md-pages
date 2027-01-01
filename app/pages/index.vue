@@ -134,8 +134,9 @@
       </p>
     </footer>
   </div>
-  <UModal v-model="isOpen" class="fixed inset-0 flex items-center justify-center">
-    <div class="p-8 bg-white rounded-lg shadow-md max-w-screen-md h-96 ">
+  <UModal v-model:open="isOpen">
+    <template #content>
+      <div class="p-8 bg-white rounded-lg shadow-md max-w-screen-md h-96 ">
       <div class="flex items-center gap-2">
       <div class="w-1/2 h-64 overflow-hidden flex items-center">
         <img class="w-full h-auto" src="~/assets/wechat-code.jpg" alt="微信捐赠">
@@ -145,18 +146,23 @@
       </div>
     </div>
     <div class="text-center text-sm text-text dark:text-text-dark">感谢您的支持！</div>
-    </div>
+      </div>
+    </template>
   </UModal>
-  <UModal v-model="isOpen2" class="fixed inset-0 flex items-center justify-center">
-    <div class="p-8 bg-white rounded-lg shadow-md max-w-screen-md h-96 flex items-center justify-center">
+  <UModal v-model:open="isOpen2">
+    <template #content>
+      <div class="p-8 bg-white rounded-lg shadow-md max-w-screen-md h-96 flex items-center justify-center">
       <div class="w-1/2 h-64 overflow-hidden">
         <img class="w-full h-auto" src="~/assets/05-640.png" alt="公众号二维码">
       </div>
-    </div>
+      </div>
+    </template>
   </UModal>
 </template>
 
 <style scoped>
+@reference "../assets/css/main.css";
+
 .btn-primary {
   @apply inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-primary hover:bg-primary/90 transition-colors duration-200;
 }

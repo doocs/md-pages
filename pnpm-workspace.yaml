@@ -1,2 +1,5 @@
 allowBuilds:
   esbuild: true
+  vue-demi: true
+  "@tailwindcss/oxide": true
+  sharp: true
