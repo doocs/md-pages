@@ -1,7 +1,7 @@
 {
   "name": "nuxt-app",
   "private": true,
-  "packageManager": "pnpm@12.31.0",
+  "packageManager": "pnpm@10.34.11",
   "type": "module",
   "scripts": {
     "build": "nuxt build",
