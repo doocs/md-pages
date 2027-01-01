@@ -2,6 +2,7 @@ import { defineNuxtConfig } from 'nuxt/config'
 
 export default defineNuxtConfig({
   modules: ['@nuxt/ui'],
+  css: ['~/assets/css/main.css'],
   colorMode: {
     classSuffix: '',
     preference: 'dark',
@@ -28,25 +29,6 @@ export default defineNuxtConfig({
     //  crawlLinks: true,
     // },
   },
-  tailwindcss: {
-    config: {
-      darkMode: 'class',
-      content: [
-        './components/**/*.{js,vue,ts}',
-        './layouts/**/*.vue',
-        './pages/**/*.vue',
-        './plugins/**/*.{js,ts}',
-        './nuxt.config.{js,ts}',
-      ],
-      theme: {
-        extend: {
-          colors: {
-            primary: '#07c160'
-          }
-        }
-      }
-    }
-  },
 
-  compatibilityDate: '2025-01-17'
+  compatibilityDate: '2027-01-01'
 })
